@@ -1,4 +1,4 @@
-# GoComet Supply Chain & Shipment Visibility Platform
+# NoComet Supply Chain & Shipment Visibility Platform
 
 A production-grade, full-stack logistics and shipment visibility platform built with **FastAPI**, **React (TypeScript)**, **PostgreSQL**, **Neo4j**, **Celery + Redis**, and **Docker**.
 
